@@ -2,7 +2,8 @@ Welcome to the GWAS-Project wiki!
 
 # Installing R and R Studio
 
-- What is R? https://www.r-project.org/about.html
+### What is R? 
+- https://www.r-project.org/about.html
 
 ### Install R and R Studio
 
