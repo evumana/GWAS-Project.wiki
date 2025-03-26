@@ -109,7 +109,7 @@ data[1:3,]
 
         # View the distribution of the phenotype 
         # Make histogram 
-            hist(data$phenotype,cex.lab=0.7,cex.main=0.7,cex.axis=0.7)
+            hist(data$phenotype)
 
 
 ![Rplot](https://github.com/user-attachments/assets/bb1ed10e-8d2b-406a-b092-61d6e0d05d03)
