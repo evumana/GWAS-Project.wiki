@@ -91,7 +91,7 @@ If you've made it this far, great job!
 
 <img src="https://github.com/user-attachments/assets/18fb6f97-bd7a-46a8-ae07-19637c524b41" width="100" height="100" alt="Ascii guy dancing">
 
-Lets head back to R
+Lets head back to R!
 
 
 ## Examine the Distribution of the Phenotype in R
