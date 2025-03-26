@@ -18,6 +18,9 @@ Welcome to the GWAS-Project wiki!
 - Then we can download R Studio: https://posit.co/downloads/
 - Download R Studio Desktop, the free open source edition. 
 
+# Download GWAS data
+- download the file called GWAS_Workshop.zip from the home page of this repo, then place it on your desktop.
+
 # How to install PLINK2
 PLINK2 is available for Linux, Windows, and Mac OS
 
