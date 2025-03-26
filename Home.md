@@ -87,6 +87,11 @@ Headers:
 
 ![image](https://github.com/user-attachments/assets/ea6289ec-cf00-4b07-a54b-fd96eb86397f)
 
+If you've made it this far, great job!
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fgiphy.com%2Fgifs%2Fgopop-dancing-friday-ascii-art-gw3LordAQW5GAWE8&psig=AOvVaw2b9NKZhD1v8mqX_0HTI_6Y&ust=1743085177487000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCNDp1Lv4p4wDFQAAAAAdAAAAABAE
+
+Lets head back to R
+
 
 ## Examine the Distribution of the Phenotype in R
 - Read in the data frame by using the following command and inserting the path to the **tutorial_phenotype** txt file
