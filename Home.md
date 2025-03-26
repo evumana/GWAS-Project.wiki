@@ -1,5 +1,7 @@
 Welcome to the GWAS-Project wiki!
 
+### Genome Wide Association Studies (GWAS)
+
 # Installing R and R Studio
 
 ### What is R? 
