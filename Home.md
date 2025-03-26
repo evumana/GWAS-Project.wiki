@@ -40,6 +40,12 @@ cd [path]
 plink2 --version
 ```
 
+## For Mac users, open the terminal application and enter the following commands
+```sh
+cd /Desktop/New_Gwas_workshop/
+./plink
+```
+
 ## On Windows, confirmation of a successful installation of PLINK2 will look like this:
 ![image](https://github.com/user-attachments/assets/7c2227cc-5ee9-484d-ad84-a8cab8692508)
 ![image](https://github.com/user-attachments/assets/0803d862-3b6d-414a-ab32-2ee0370dc850)
