@@ -45,6 +45,12 @@ plink2 --version
 cd /Desktop/New_Gwas_workshop/
 ./plink
 ```
+- If you get a security issue during any point in this process on Mac, go to settings -> privacy and security -> security
+- Click open
+- Click open anyway next to the plink notification within that tab
+- Run the command again
+- it should look something like this:
+
 
 ## On Windows, confirmation of a successful installation of PLINK2 will look like this:
 ![image](https://github.com/user-attachments/assets/7c2227cc-5ee9-484d-ad84-a8cab8692508)
