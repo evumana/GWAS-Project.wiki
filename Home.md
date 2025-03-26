@@ -88,7 +88,8 @@ Headers:
 ![image](https://github.com/user-attachments/assets/ea6289ec-cf00-4b07-a54b-fd96eb86397f)
 
 If you've made it this far, great job!
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fgiphy.com%2Fgifs%2Fgopop-dancing-friday-ascii-art-gw3LordAQW5GAWE8&psig=AOvVaw2b9NKZhD1v8mqX_0HTI_6Y&ust=1743085177487000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCNDp1Lv4p4wDFQAAAAAdAAAAABAE
+
+<img src="https://github.com/user-attachments/assets/18fb6f97-bd7a-46a8-ae07-19637c524b41" width="100" height="100" alt="Ascii guy dancing">
 
 Lets head back to R
 
