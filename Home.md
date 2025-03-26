@@ -33,7 +33,7 @@ PLINK2 is available for Linux, Windows, and Mac OS
 ## For Windows users, open your command prompt application. 
 - Copy the path of your **GWAS_workshop** folder and switch to that directory using this code:
 ```sh
-cd [path]
+cd /Desktop/New_Gwas_Workshop
 ```
 - Confirm installation by checking the version of plink using this code:
 ```sh
