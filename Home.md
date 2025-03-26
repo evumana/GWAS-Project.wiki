@@ -50,11 +50,16 @@ cd /Desktop/New_Gwas_workshop/
 - Click open anyway next to the plink notification within that tab
 - Run the command again
 - it should look something like this:
+<img width="444" alt="Screenshot 2025-03-26 at 8 37 43 AM" src="https://github.com/user-attachments/assets/7c492eeb-b1c1-4de6-9bd7-af3d7fd26dae" />
 
 
 ## On Windows, confirmation of a successful installation of PLINK2 will look like this:
 ![image](https://github.com/user-attachments/assets/7c2227cc-5ee9-484d-ad84-a8cab8692508)
 ![image](https://github.com/user-attachments/assets/0803d862-3b6d-414a-ab32-2ee0370dc850)
+
+## on Mac, successful installation should look like this:
+<img width="470" alt="Screenshot 2025-03-26 at 8 37 03 AM" src="https://github.com/user-attachments/assets/ba6f9b68-cdfc-4a1d-bd6c-20129e348e37" />
+
 
 # Viewing the different files on Windows
 - Open the different files in a txt file reader such as _Notepad_  
