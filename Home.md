@@ -58,7 +58,7 @@ cd /Desktop/New_Gwas_workshop/
 ![image](https://github.com/user-attachments/assets/0803d862-3b6d-414a-ab32-2ee0370dc850)
 
 ## on Mac, successful installation should look like this:
-<img width="470" alt="Screenshot 2025-03-26 at 8 37 03 AM" src="https://github.com/user-attachments/assets/ba6f9b68-cdfc-4a1d-bd6c-20129e348e37" />
+<img width="476" alt="Screenshot 2025-03-26 at 8 41 50 AM" src="https://github.com/user-attachments/assets/f84b2538-bf29-4563-b365-d664f8b77c56" />
 
 
 # Viewing the different files on Windows
