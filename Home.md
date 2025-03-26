@@ -97,7 +97,8 @@ Lets head back to R
 ## Examine the Distribution of the Phenotype in R
 - Read in the data frame by using the following command and inserting the path to the **tutorial_phenotype** txt file
 ```r
-data <- read.table([path])
+data <- read.table("~/Desktop/New_GWAS_Workshop/tutorial_phenotype.txt",
+                   header=T)
 ```
 - View the first three lines of the data using the following command
 ```r
