@@ -31,9 +31,9 @@ PLINK2 is available for Linux, Windows, and Mac OS
 # How to test PLINK2
 
 ## For Windows users, open your command prompt application. 
-- Copy the path of your **GWAS_workshop** folder and switch to that directory using this code:
+- Copy the path of your **New_GWAS_workshop** folder and switch to that directory using this code:
 ```sh
-cd /Desktop/New_Gwas_Workshop
+cd \Desktop\New_Gwas_Workshop\New_Gwas_Workshop
 ```
 - Confirm installation by checking the version of plink using this code:
 ```sh
@@ -54,8 +54,7 @@ cd /Desktop/New_Gwas_workshop/
 
 
 ## On Windows, confirmation of a successful installation of PLINK2 will look like this:
-![image](https://github.com/user-attachments/assets/7c2227cc-5ee9-484d-ad84-a8cab8692508)
-![image](https://github.com/user-attachments/assets/0803d862-3b6d-414a-ab32-2ee0370dc850)
+![image](https://github.com/user-attachments/assets/844a9fe7-8fe3-4e7d-92cd-313d8418caed)
 
 ## on Mac, successful installation should look like this:
 <img width="476" alt="Screenshot 2025-03-26 at 8 41 50 AM" src="https://github.com/user-attachments/assets/f84b2538-bf29-4563-b365-d664f8b77c56" />
