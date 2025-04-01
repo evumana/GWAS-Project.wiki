@@ -114,7 +114,7 @@ data[1:3,]
 ![Rplot](https://github.com/user-attachments/assets/bb1ed10e-8d2b-406a-b092-61d6e0d05d03)
 
 
-## Shapiro-Wilk Test
+# Shapiro-Wilk Test
 - The Shapiro-Wilk test is used to determine if a sample data set comes from a population that follows a normal distribution. 
 - A low p-value (<0.05) indicates that the data is not normally distributed. 
 
@@ -125,6 +125,22 @@ Results Should Look Like This:
 
 
 <img width="661" alt="Screen Shot 2025-03-26 at 3 32 04 PM" src="https://github.com/user-attachments/assets/50c0d73e-65e8-43e4-b567-bd3e739bfba8" />
+
+# Transform The Phenotype in R
+- Our results from the Shapiro-Wilk test show us that our histogram was not normally distributed because our p-value (0.0001424) was <0.05. So we need transform our phenotype to be normally distributed. 
+
+        # Rank Normalized Phenotype 
+            library(RNOmni)
+            phenoRN = RankNorm(data$phenotype)
+            hist(phenoRN)
+
+Results Should Look Like This:
+
+
+![PhenoRN](https://github.com/user-attachments/assets/89b78ce1-092d-489b-a613-f3a952bcde8d)
+
+
+
 
 
         
