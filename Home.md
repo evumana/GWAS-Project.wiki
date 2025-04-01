@@ -114,6 +114,18 @@ data[1:3,]
 ![Rplot](https://github.com/user-attachments/assets/bb1ed10e-8d2b-406a-b092-61d6e0d05d03)
 
 
+## Shapiro-Wilk Test
+- The Shapiro-Wilk test is used to determine if a sample data set comes from a population that follows a normal distribution. 
+- A low p-value (<0.05) indicates that the data is not normally distributed. 
+        #To run a Shapiro-Wilk test 
+            shapiro.test(data$phenotype)
 
+Results Should Look Like This: 
+
+
+<img width="661" alt="Screen Shot 2025-03-26 at 3 32 04 PM" src="https://github.com/user-attachments/assets/50c0d73e-65e8-43e4-b567-bd3e739bfba8" />
+
+
+        
 
 
