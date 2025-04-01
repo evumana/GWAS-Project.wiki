@@ -117,7 +117,8 @@ data[1:3,]
 ## Shapiro-Wilk Test
 - The Shapiro-Wilk test is used to determine if a sample data set comes from a population that follows a normal distribution. 
 - A low p-value (<0.05) indicates that the data is not normally distributed. 
-        #To run a Shapiro-Wilk test 
+
+        # To run a Shapiro-Wilk test 
             shapiro.test(data$phenotype)
 
 Results Should Look Like This: 
