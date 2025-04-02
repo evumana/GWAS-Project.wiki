@@ -93,7 +93,7 @@ If you've made it this far, great job!
 Lets head back to R!
 
 ## First, let's install some necessary libraries.
-- On the bottom right tab of your R Studio window, look for the "Packages" tab. Search and install the following libraries by checking the box next to them: data.table, dpylr, ggplot2, RNOmni.
+- On the bottom right tab of your R Studio window, look for the "Packages" tab. Search and install the following libraries by checking the box next to them: data.table, dpylr, ggplot2, RNOmni. If they do not show up, press the "Install" button in that tab and search for the library names in the blank line, then hit install.
 - Now, enter the following lines of R code:
 ```r
 library(data.table)
