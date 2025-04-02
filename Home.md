@@ -4,7 +4,7 @@ Welcome to the GWAS-Project wiki!
 - Extremely important tool for examining the relationship between specific genes and phenotypes
 - Examines Single Nucleotide Polymorphisms (SNPs), which are small variations in the genome, and tests for their association with the phenotype being studied. 
 - Very efficient as it can screen the hundreds of thousands of SNPs across a large group of subjects to find where these SNPs are. Once this information has been identified, various statistical anaylses and representations can be done to analyze these results.
-- GWAS is useful as it can help find precisely what parts of the genome are associated with certain diseases, drug responses, or other risl factors to more efficiently and accurately develop treatments for these diseases. It can also be applied to specific individuals to test their genetic predisposition to a disease or predict their reaction to a drug.
+- GWAS is useful as it can help find precisely what parts of the genome are associated with certain diseases, drug responses, or other risk factors to more efficiently and accurately develop treatments for these diseases. It can also be applied to specific individuals to test their genetic predisposition to a disease or predict their reaction to a drug.
 
 # Installing R and R Studio
 
