@@ -92,7 +92,7 @@ If you've made it this far, great job!
 
 Lets head back to R!
 
-##First, let's install some necessary libraries.
+## First, let's install some necessary libraries.
 - On the bottom right tab of your R Studio window, look for the "Packages" tab. Search and install the following libraries by checking the box next to them: data.table, dpylr, ggplot2, RNOmni.
 - Now, enter the following lines of R code:
 ```r
@@ -167,6 +167,25 @@ Results Should Look Like This:
             fwrite(data, 'sample_phenotype_RNphenotype.txt', quote=F, row.names = F,sep="\t")
 
 - The "sample_phenotype_RNphenotype.txt" file will be created in the home folder. 
+
+## Now, let's use linkage disequilibrium to "trim" our SNPs down. This will find the "Functional" SNP (Or SNPs) in an LD block.
+```r
+system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
+```
+### Step 2 is to calculate ten Principal Components (PCs) using our pruned SNP set.
+```r
+system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --extract plink2.prune.in --pca 10")
+```
+
+### Let's plot the PCs!
+```r
+pcs = fread("plink2.eigenvec")
+ggplot(pcs, aes(x=PC1,y=PC2)) + geom_point()
+```
+
+Your resulting plot should look like this:
+
+<img width="563" alt="Screenshot 2025-04-02 at 9 18 18 AM" src="https://github.com/user-attachments/assets/e9f13244-0ad2-40b6-ae47-eb2d43085258" />
 
 
 
