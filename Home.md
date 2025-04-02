@@ -92,6 +92,15 @@ If you've made it this far, great job!
 
 Lets head back to R!
 
+##First, let's install some necessary libraries.
+- On the bottom right tab of your R Studio window, look for the "Packages" tab. Search and install the following libraries by checking the box next to them: data.table, dpylr, ggplot2, RNOmni.
+- Now, enter the following lines of R code:
+```r
+library(data.table)
+library(dplyr)
+library(ggplot2)
+library(RNOmni)
+```
 
 ## Examine the Distribution of the Phenotype in R
 - Read in the data frame by using the following command and inserting the path to the **tutorial_phenotype** txt file
@@ -130,7 +139,6 @@ Results Should Look Like This:
 - Our results from the Shapiro-Wilk test show us that our histogram was not normally distributed because our p-value (0.0001424) was <0.05. So we need transform our phenotype to be normally distributed. 
 
         # Rank Normalized Phenotype 
-            library(RNOmni)
             phenoRN = RankNorm(data$phenotype)
             hist(phenoRN)
 
