@@ -172,7 +172,7 @@ Results Should Look Like This:
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 ```
-### Step 2 is to calculate ten Principal Components (PCs) using our pruned SNP set.
+### Step 2 is to calculate ten Principal Components (PCs) using our pruned SNP set. This helps us account for population structure in further analyses.
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --extract plink2.prune.in --pca 10")
 ```
