@@ -159,7 +159,7 @@ Results Should Look Like This:
 
 <img width="352" alt="PhenoRN Shapiro Wilk" src="https://github.com/user-attachments/assets/d14ca933-5fa2-4ca0-b0a2-64188a433d51" />
 
-- The Shapiro-Wilk test shows that our phenotype is normally distributed because the p-value is greater than 0.5
+- The Shapiro-Wilk test shows that our phenotype is normally distributed because the p-value is greater than 0.05
 - Now we want to write the rank-normalized phenotype to a file for plink2. Run the command below:
 
         # Write rank-normalized phenotype to file for plink2
