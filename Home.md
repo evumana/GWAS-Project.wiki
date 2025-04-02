@@ -187,6 +187,12 @@ Your resulting plot should look like this:
 
 <img width="563" alt="Screenshot 2025-04-02 at 9 18 18 AM" src="https://github.com/user-attachments/assets/e9f13244-0ad2-40b6-ae47-eb2d43085258" />
 
+Let's make it pretty(But also more functional). The following commands will color each population differently:
+```r
+popinfo = fread("genotypes_popinfo.txt")
+pcs = left_join(pcs,popinfo,by = join_by(IID))
+ggplot(pcs, aes(x=PC1,y=PC2,color=population)) + geom_point()
+```
 
 
 
