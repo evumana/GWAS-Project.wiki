@@ -226,7 +226,7 @@ Now, we have this plot:
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile gwas2.0/genotypes --glm --pheno sample_phenotype_RNphenotype.txt --pheno-name RNphenotype --covar plink2.eigenvec --adjust --out sampleGWAS")
 ```
-## Here is an explanation for PLINK each option we used for GWAS:
+## Here is an explanation of each option used for the GWAS PLINK command:
 - bfile: Tells plink your data files that begin with genotypes are in binary format 
 - glm: Tells plink to conduct association analyses to determine if theres a relationship between genetic variations. 
 - pheno: Tells plink the phenotype is located in a separate phenotype file
