@@ -175,14 +175,30 @@ Results Should Look Like This:
 
 # Genotype PCA
 
-## Now, let's use linkage disequilibrium to "trim" our SNPs down. This will find the "Functional" SNP (Or SNPs) in an LD block.
+## Step 1: Now, let's use linkage disequilibrium to "trim" our SNPs down. This will find the "Functional" SNP (Or SNPs) in an LD block.
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 ```
-### Step 2 is to calculate ten Principal Components (PCs) using our pruned SNP set. This helps us account for population structure in further analyses.
+
+- After running step 1 you should have a similar message to the screenshot down below. 
+- You should also have the following files: plink2.log, plink2.prune.in, and plink2.prune.out
+
+<img width="617" alt="Screen Shot 2025-04-02 at 4 20 07 PM" src="https://github.com/user-attachments/assets/7c305ef9-f90a-4847-8cea-c02bfb96caff" />
+
+
+### Step 2: Calculate ten Principal Components (PCs) using our pruned SNP set. This helps us account for population structure in further analyses.
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --extract plink2.prune.in --pca 10")
 ```
+
+- After running step 2 you should have a similar message to the screenshot down below. 
+- You should also have the following files: plink2.eigenval and plink2.eigenvec
+
+<img width="656" alt="Screen Shot 2025-04-02 at 4 28 38 PM" src="https://github.com/user-attachments/assets/368fe285-7aa3-47c9-8411-3441142b54e9" />
+
+
+<img width="729" alt="Screen Shot 2025-04-02 at 4 29 21 PM" src="https://github.com/user-attachments/assets/e8102bed-0ed2-4173-b373-0fb18f43040d" />
+
 
 ### Let's plot the PCs!
 ```r
