@@ -221,6 +221,21 @@ Now, we have this plot:
 
 <img width="557" alt="Screenshot 2025-04-02 at 9 22 28 AM" src="https://github.com/user-attachments/assets/c0f24745-0496-4a42-b434-757e1b19e14d" />
 
+# Running GWAS
+## GWAS Plink Command for Macs
+```r
+system("~/Desktop/New_Gwas_Workshop/plink2 --bfile gwas2.0/genotypes --glm --pheno sample_phenotype_RNphenotype.txt --pheno-name RNphenotype --covar plink2.eigenvec --adjust --out sampleGWAS")
+```
+## Here is an explanation for PlINK each option we used for GWAS:
+- bfile: Tells plink your data files that begin with genotypes are in binary format 
+- glm:
+- pheno: Tells plink the phenotype is located in a separate phenotype file
+- pheno-name: Tells plink the column heading of the phenotype to use in the phenotype file (RNphenotype)
+- covar:
+- adjust: Tells plink to adjust the p-values for each SNP using various multiple-testing correction methods. 
+- out: Tells plink the text to begin
+
+
 ## This is the command to create the filtered GWAS
 gwas_filtered <- fread("sampleGWAS.RNphenotype.glm.linear") %>%
   filter(TEST == "ADD")
