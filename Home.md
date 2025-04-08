@@ -261,7 +261,7 @@ manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
 
 ![Manhattan Plot](https://github.com/user-attachments/assets/58b96b41-33bc-4b4c-a3a5-1e3bc934e5fb)
 
-##How to use LocusZoom to visualize GWAS results
+## How to use LocusZoom to visualize GWAS results
 - Go to http://locuszoom.org/
 - Click on "MY.LOCUSZOOM.ORG"
 - Create an account. This allows the website to email you when their job is complete.
@@ -270,7 +270,7 @@ manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
 - Set a _Build*_, in our case, choose GRch38
 - Choose a GWAS file, we are using the _.linear_ that we generated in the previous step
 - Using the _Variant from columns_ tab, ensure that each distinction matches up with the columns in the _.linear_ file 
-- After clicking _Next_, set _Allele Frequency_ to "Ref" and _Specify from_ to "Frequency"
+- After clicking _Next_, set _Allele Frequency_ to "Ref" and _Specify from_ to "Frequency". Set the "Frequency" to the appropriate header
 - After clicking _Accept options_, click _Submit_
 - Now we wait for LocusZoom to do its job. 
 - Feel free to take a snack break as the time for job completion varies depending on how many users are in the job queue. 
