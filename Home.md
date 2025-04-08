@@ -240,9 +240,26 @@ system("~/Desktop/New_Gwas_Workshop/plink2 --bfile gwas2.0/genotypes --glm --phe
 gwas_filtered <- fread("sampleGWAS.RNphenotype.glm.linear") %>%
   filter(TEST == "ADD")
 
+# Creating a Manhattan Plot in R
+## Filter GWAS data
+- We need to filter the GWAS data so that it only plots data where the Test column is equal to "Add"
 
+```r
+# This is the command to create the filtered GWAS
+gwas_filtered <- fread("sampleGWAS.RNphenotype.glm.linear") %>%
+  filter(TEST == "ADD")
+```
 
+## How to create a Manhattan Plot for Macs 
+- To create a Manhattan Plot run the following command. 
+```r
+library(qqman)
+manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
+```
+- In the plot section you should see the following: 
+- This command can take up to 5-10 minutes to run. 
 
+![Manhattan Plot](https://github.com/user-attachments/assets/58b96b41-33bc-4b4c-a3a5-1e3bc934e5fb)
 
 
 
