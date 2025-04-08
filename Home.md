@@ -173,6 +173,8 @@ Results Should Look Like This:
 
 - The "sample_phenotype_RNphenotype.txt" file will be created in the home folder. 
 
+# Genotype PCA
+
 ## Now, let's use linkage disequilibrium to "trim" our SNPs down. This will find the "Functional" SNP (Or SNPs) in an LD block.
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
