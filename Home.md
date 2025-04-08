@@ -275,6 +275,12 @@ manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
 - Now we wait for LocusZoom to do its job. 
 - Feel free to take a snack break as the time for job completion varies depending on how many users are in the job queue. 
 
+- After the job has completed, LocusZoom will send a confirmation email. Sometimes, you may have to check your junk/spam folder.
+![image](https://github.com/user-attachments/assets/4b2c3df1-4126-42af-b4ac-4c9818b0aa90)
+
+# LocusZoom plot of top hit rs7705093
+![image](https://github.com/user-attachments/assets/d28c7c8d-0c81-4440-a116-9e60d9b2747a)
+- To show the LD range as depicted by the example, hover over your LocusZoom plot and click _Show Legend_
 
 
 
