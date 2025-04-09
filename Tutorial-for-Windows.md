@@ -1,4 +1,4 @@
-**## Plink2 Installation**
+## Plink2 Installation
 
 # How to test PLINK2
 
