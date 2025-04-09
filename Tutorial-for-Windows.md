@@ -1,0 +1,47 @@
+**## Plink2 Installation**
+
+# How to test PLINK2
+
+For Windows users, open your command prompt application. 
+- Copy the path of your **New_GWAS_workshop** folder and switch to that directory using this code:
+```sh
+cd \Desktop\New_Gwas_Workshop\New_Gwas_Workshop
+```
+- Confirm installation by checking the version of plink using this code:
+```sh
+plink2 --version
+```
+# On Windows, confirmation of a successful installation of PLINK2 will look like this:
+![image](https://github.com/user-attachments/assets/844a9fe7-8fe3-4e7d-92cd-313d8418caed)
+
+# Viewing the different files on Windows
+- Open the different files in a txt file reader such as _Notepad_  
+- The documentation provides an explanation for the different columns found in files: https://www.cog-genomics.org/plink/1.9/formats
+
+## PLINK2 .fam file
+Headers:
+1. Family ID ('FID')
+2. Within-family ID ('IID'; cannot be '0')
+3. Within-family ID of father ('0' if father isn't in dataset)
+4. Within-family ID of mother ('0' if mother isn't in dataset)
+5. Sex code ('1' = male, '2' = female, '0' = unknown)
+6. Phenotype value ('1' = control, '2' = case, '-9'/'0'/non-numeric = missing data if case/control)
+
+![image](https://github.com/user-attachments/assets/13985f60-f0af-4908-851f-afba39cea91b)
+
+## PLINK2 .bim file
+Headers:
+1. Chromosome code (either an integer, 'X'/'Y'/'XY'/'MT'; '0' indicates unknown) or name
+2. Variant identifier
+3. Position in morgans or centimorgans (safe to use dummy value of '0')
+4. Base-pair coordinate (1-based; limited to (2^31)-2)
+5. Allele 1 (corresponding to clear bits in .bed; usually minor)
+6. Allele 2 (corresponding to set bits in .bed; usually major)
+
+![image](https://github.com/user-attachments/assets/ea6289ec-cf00-4b07-a54b-fd96eb86397f)
+
+If you've made it this far, great job!
+
+<img src="https://github.com/user-attachments/assets/18fb6f97-bd7a-46a8-ae07-19637c524b41" width="100" height="100" alt="Ascii guy dancing">
+
+Lets head back to R!
