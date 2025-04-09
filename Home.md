@@ -226,7 +226,7 @@ Now, we have this plot:
 # Running GWAS
 ## GWAS Plink Command for Macs
 ```r
-system("~/Desktop/New_Gwas_Workshop/plink2 --bfile gwas2.0/genotypes --glm --pheno sample_phenotype_RNphenotype.txt --pheno-name RNphenotype --covar plink2.eigenvec --adjust --out sampleGWAS")
+system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --glm --pheno sample_phenotype_RNphenotype.txt --pheno-name RNphenotype --covar plink2.eigenvec --adjust --out sampleGWAS")
 ```
 ## Here is an explanation of each option used for the GWAS PLINK command:
 - bfile: Tells plink your data files that begin with genotypes are in binary format 
