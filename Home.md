@@ -261,8 +261,6 @@ manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
 - In the plot section you should see the following: 
 - This command can take up to 5-10 minutes to run. 
 
-## Let's get you started with the problem set data
-
 ![Manhattan Plot](https://github.com/user-attachments/assets/58b96b41-33bc-4b4c-a3a5-1e3bc934e5fb)
 
 ## How to use LocusZoom to visualize GWAS results
