@@ -102,10 +102,12 @@ library(ggplot2)
 library(RNOmni)
 ```
 
+- If it's not already, make sure that the "New_Gwas_Workshop" folder is downloaded and on your desktop
 - Let's change our working directory (or folder) to the New Gwas Workshop
 ```r
 setwd("~/Desktop/New_Gwas_Workshop")
 ```
+
 
 ## Examine the Distribution of the Phenotype in R
 - Read in the data frame by using the following command and inserting the path to the **tutorial_phenotype** txt file
