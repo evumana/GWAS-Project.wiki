@@ -35,6 +35,8 @@ qq(prob_gwas_filtered$P)
 ```
 <img width="495" alt="Screenshot 2025-04-09 at 9 09 42 AM" src="https://github.com/user-attachments/assets/24b11f0b-366f-41a4-a74f-fd9266d9faf4" />
 
-## Question 4 Explanation: The Manhattan plot show the p-value (-log10) for each SNP tested in the GWAS across all chromosomes. Each black or grey dot represents a SNP. The y-axis represents the strength of association as compared to the phenotype. Dots above the red line indicate genome-wide significant SNPs. The Q-Q plot compares observed p-values (-log10) to the expected distribution under the null hypothesis. The red line represents the expected values. Dots that deviate from the red line indicate
+## Question 4 Explanation
+- The Manhattan plot show the p-value (-log10) for each SNP tested in the GWAS across all chromosomes. Each black or grey dot represents a SNP. The y-axis represents the strength of association as compared to the phenotype. Dots above the red line indicate genome-wide significant SNPs. 
+- The Q-Q plot compares observed p-values (-log10) to the expected distribution under the null hypothesis. The red line represents the expected values. Dots that deviate from the red line indicate that those SNPs are significantly associated with phenotype beyond what would be predicted by chance and a normal distribution. 
 
  
