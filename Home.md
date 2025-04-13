@@ -237,6 +237,71 @@ system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --glm --pheno sampl
 - adjust: Tells plink to adjust the p-values for each SNP using various multiple-testing correction methods. 
 - out: Tells plink the text to begin
 
+## GWAS Output
+- Three output files will be produced: _sampleGWAS.log_ _sampleGWAS.RNphenotype.glm.linear_ _sampleGWAS.RNphenotype.glm.linear.adjusted_
+- The .log file will have the same initial message that was displayed when you ran the command
+
+## The .glm.linear file contains the results of the linear regression for each SNP
+![image](https://github.com/user-attachments/assets/84408e83-1588-48a5-81ff-7e44db6b0d8a)
+Each column means:
+
+`#CHROM` Chromosome code
+
+`POS` Base-pair coordinate
+
+`ID` Variant ID
+
+`REF` Reference allele
+
+`ALT` Alternate allele 1
+
+`PROVISIONAL_REF?` Reports whether REF allele is provisional
+
+`A1` Counted allele in regression
+
+`OMITTED A1_FREQ` Omitted allele
+
+`TEST` Test identifier
+
+`OBS_CT` Number of samples in regression 
+
+`BETA` Regression coefficient (for A1 allele)
+
+`SE` Standard error of log-odds (i.e. beta)
+
+`T_STAT` t-statistic for linear regression
+
+`P` Asymptotic p-value for T/chisq-stat
+
+`ERRCODE` When result is 'NA', an error code describing the reason
+
+## The `.glm.linear.adjusted` file contains adjusted p-values for each SNP sorted by most significance
+![image](https://github.com/user-attachments/assets/bd39418f-3a94-4caf-b59b-9360d0496935)
+Each column means: 
+
+`#CHROM` Chromosome code
+
+`ID` Base-pair coordinate
+
+`A1` Counted allele in regression
+
+`UNADJ` Unadjusted p-value
+
+`GC` Devlin & Roeder (1999) genomic control corrected p-value
+
+`BONF` Bonferroni correction
+
+`HOLM` Holm-Bonferroni (1979) adjusted p-value
+
+`SIDAK_SS` Šidák single-step adjusted p-value
+
+`SIDAK_SD` Šidák step-down adjusted p-value 
+
+`FDR_BH` Benjamini & Hochberg (1995) step-up false discovery control
+
+`FDR_BY` Benhamini & Yekutieli (2001) step-up false discovery control
+
+Here is a link for the documentation describing the different files: https://www.cog-genomics.org/plink/2.0/formats#glm_linear
 
 ## This is the command to create the filtered GWAS
 gwas_filtered <- fread("sampleGWAS.RNphenotype.glm.linear") %>%
