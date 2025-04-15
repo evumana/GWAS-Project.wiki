@@ -16,7 +16,7 @@ All required data files are located in the New_Gwas_Workshop folder. We will be 
 
 6. 
 
-7. Lets move to LocusZoom. Looking at your top SNPs, is there any functional information known about them? If they're located on a gene, which one? How may these loci be functioning in response to Lu Wolf's spirit? Include screenshots from Locuszoom or other appropriate databases in your answer.
+7. Lets move to LocusZoom. Looking at your top SNPs, is there any functional information known about them? If they're located on or near a gene, which one? How may these loci be functioning in response to Lu Wolf's spirit? Include screenshots from Locuszoom or other appropriate databases in your answer.
 
 8. Make a plot and legend of your top hit's genotype vs phenotype. Is the minor allele associated with an increase or decrease in spirit?
 
