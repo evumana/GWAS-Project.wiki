@@ -182,6 +182,14 @@ Results Should Look Like This:
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 ```
 
+- Here is an explanation of each PLINK option we used:
+
+`--bile` tells plink your data files that begin with genotypes are in binary format
+
+`--indep-pairwise 500kb 0.1` tells plink that pairs of variants in the current window with a squared correlation greater than the threshold (0.1) are noted in the "plink2.prune.in" file and the IDS of all excluded variants (ones that did not reach the threshold) are written to the "plink2.prune.out" file.
+
+
+
 - After running step 1 you should have a similar message to the screenshot down below. 
 - You should also have the following files: plink2.log, plink2.prune.in, and plink2.prune.out
 
@@ -192,6 +200,16 @@ system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --indep-pairwise 50
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --extract plink2.prune.in --pca 10")
 ```
+
+- Here is an explanation of each PLINK option we used:
+
+`--bile` tells plink your data files that begin with genotypes are in binary format
+
+`--extract` accepts a text input file that contains a list of variant IDS
+
+`--pca 10` extracts the top 10 principal components of the variance standardized relationship. PCA shows the similarities between groups of samples in a dataset. 
+
+
 
 - After running step 2 you should have a similar message to the screenshot down below. 
 - You should also have the following files: plink2.eigenval and plink2.eigenvec
