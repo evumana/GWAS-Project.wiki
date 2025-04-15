@@ -10,4 +10,8 @@ All required data files are located in the New_Gwas_Workshop folder. We will be 
 
 3. I'm not good with numbers. Can you visually show me the significant SNPs? Make a Q-Q plot and a Manhattan plot of the results. Attach the plots into this document and write a figure legend similar to scientific papers explaining what each plot means. 
 
-4. What does the Q-Q plot indicate about the data? Are there potential confounders in the data that indicate further analysis is required?  
+4. What does the Q-Q plot indicate about the data? Are there potential confounders in the data that indicate further analysis is required?
+
+5.  
+
+6. Lets move to LocusZoom. Looking at your top SNPs, is there any functional information known about them? If they're located on a gene, which one? How may these loci be functioning in response to Lu Wolf's spirit? Include screenshots from Locuszoom or other appropriate databases in your answer.
