@@ -405,7 +405,7 @@ What is a qq plot?
 ![image](https://github.com/user-attachments/assets/d28c7c8d-0c81-4440-a116-9e60d9b2747a)
 - To show the LD range as depicted by the example, hover over your LocusZoom plot and click _Show Legend_
 
-## Making a boxplot of top SNP using R
+## Making a boxplot of top SNP using R for windows
 ```r
 system("C:\\Users\\rumyr\\Downloads\\New_Gwas_Workshop\\New_Gwas_Workshop\\plink2 --bfile \"C:\\Users\\rumyr\\Downloads\\New_Gwas_Workshop\\New_Gwas_Workshop\\genotypes\" --snp 5:96954943:C:T --recode A --out rs7705093_genotypes")
 
@@ -421,6 +421,23 @@ boxplot(merged$RNphenotype~merged$`5:96954943:C:T_C`,
         ylab = "Rank-normalized phenotype",
         xlab = "rs7705093 genotype")
 ```
+
+## for mac
+```r
+system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --snp 5:96954943:C:T --recode A --out rs7705093_genotypes")
+
+gts = fread("rs7705093_genotypes.raw")
+pts = fread("sample_phenotype_RNphenotype.txt")
+
+names(pts)
+names(gts)
+merged = merge(pts, gts, by ="IID")
+
+boxplot(merged$RNphenotype~merged$`5:96954943:C:T_C`,
+        ylab = "Rank-normalized phenotype",
+        xlab = "rs7705093 genotype")
+```
+
 - Results 
 
 ![image](https://github.com/user-attachments/assets/cf132e44-8b2a-497c-b37d-1ae0757a36ac)
