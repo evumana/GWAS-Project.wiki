@@ -357,6 +357,11 @@ qq(gwas_filtered$P)
 - In the plot section you should see the following:
 <img width="419" alt="image" src="https://github.com/user-attachments/assets/d49bb433-a1df-47f1-9ce5-4057bd2f257b" />
 
+
+What is a qq plot?
+- A QQ plot allows us to visually test if a dataset is normally distributed. The x-axis represents the points of a standard normal distribution, and the y-axis represents the points of the data. If the data is normally distributed the points will cluster around a straight line. If the data is not from the same distribution the points will deviate from the straight line. This indicates the differences in the distribution. 
+
+
 ## How to use LocusZoom to visualize GWAS results
 - Go to http://locuszoom.org/
 
