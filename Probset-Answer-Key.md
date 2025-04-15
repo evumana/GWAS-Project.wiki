@@ -51,6 +51,12 @@ shapiro.test(phenoRN)
 
 The p-value is now >0.05 so it is now normally distributed. 
 
+Write the Rank Normalized Phenotype to a txt file
+```r
+# Write rank-normalized phenotype to file for plink2
+Problem_set_data = mutate(Problem_set_data, RNphenotype = phenoRN)
+fwrite(data, 'PS_phenotype_RNphenotype.txt', quote=F, row.names = F,sep="\t")
+```
 
 ## Question 3 Answers
 ```r
