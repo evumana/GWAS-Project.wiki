@@ -422,7 +422,7 @@ boxplot(merged$RNphenotype~merged$`5:96954943:C:T_C`,
         xlab = "rs7705093 genotype")
 ```
 
-## for mac
+## For Mac
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --snp 5:96954943:C:T --recode A --out rs7705093_genotypes")
 
