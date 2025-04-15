@@ -24,6 +24,34 @@ prob_gwas_filtered <- fread("sampleGWAS_probset.RNphenotype.glm.linear") %>%
   filter(TEST == "ADD")
 ```
 
+## Question 1 Answers 
+```r
+setwd("~/Desktop/New_Gwas_Workshop")
+Problem_set_data <- fread("~/Desktop/New_GWAS_Workshop/problem_set_phenotype.txt")
+```
+
+```r
+hist(Problem_set_data$phenotype)
+shapiro.test(Problem_set_data$phenotype)
+```
+![Problem Set Histogram not RN](https://github.com/user-attachments/assets/5221c758-a0e2-419a-95db-fa3a29de2ace)
+
+<img width="529" alt="Shapiro-Wilk Test Not RN PS" src="https://github.com/user-attachments/assets/f1907798-0f90-47f9-b059-7b4243fd79c6" />
+
+No it is not normally distributed because p-value is <0.05. So we need to adjust the phenotype and make it normally distributed. 
+
+```r
+phenoRN = RankNorm(Problem_set_data$phenotype)
+hist(phenoRN)
+shapiro.test(phenoRN)
+```
+![RN Histogram for Prob Set](https://github.com/user-attachments/assets/8e0edb09-b09a-4849-bbcd-01be60cf6fcd)
+
+<img width="409" alt="Shapiro Wilk Test RN PS" src="https://github.com/user-attachments/assets/ddcbe6ec-a3a7-435f-93fb-374ec3baa886" />
+
+The p-value is now >0.05 so it is now normally distributed. 
+
+
 ## Question 3 Answers
 ```r
 manhattan(prob_gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
