@@ -9,14 +9,14 @@ cd \Desktop\New_Gwas_Workshop\New_Gwas_Workshop
 ```sh
 plink2 --version
 ```
-### Confirmation of a successful installation of PLINK2 will look like this:
+Confirmation of a successful installation of PLINK2 will look like this:
 ![image](https://github.com/user-attachments/assets/844a9fe7-8fe3-4e7d-92cd-313d8418caed)
 
 ### Viewing the different files
 3. Open the different files in a txt file reader such as _Notepad_  
 - The documentation provides an explanation for the different columns found in files: https://www.cog-genomics.org/plink/1.9/formats
 
-### PLINK2 .fam file
+PLINK2 .fam file
 Headers:
 - Family ID ('FID')
 - Within-family ID ('IID'; cannot be '0')
@@ -27,7 +27,7 @@ Headers:
 
 ![image](https://github.com/user-attachments/assets/13985f60-f0af-4908-851f-afba39cea91b)
 
-### PLINK2 .bim file
+PLINK2 .bim file
 Headers:
 - Chromosome code (either an integer, 'X'/'Y'/'XY'/'MT'; '0' indicates unknown) or name
 - Variant identifier
@@ -42,7 +42,7 @@ If you've made it this far, great job!
 
 <img src="https://github.com/user-attachments/assets/18fb6f97-bd7a-46a8-ae07-19637c524b41" width="100" height="100" alt="Ascii guy dancing">
 
-### Lets head back to R!
+**Lets head back to R!**
 
 # Coding and Data Visualization in R
 
@@ -73,11 +73,11 @@ library(RNOmni)
 Now, we're ready to work with the data
 
 ### Examine the Distribution of the Phenotype in R ###
-1. Read in the data frame by using the following command and declaring the tutorial_phenotype.txt file
+3. Read in the data frame by using the following command and declaring the tutorial_phenotype.txt file
 ```r
 data = fread(tutorial_phenotype.txt)
 ```
-2. View the first three lines of the data using the following command
+4. View the first three lines of the data using the following command
 ```r
 data[1:3,]
 ```
@@ -85,7 +85,7 @@ Your results should look like this:
 ![image](https://github.com/user-attachments/assets/95419082-499b-4c46-b290-32d58bbd521a)
 
 ### Distribution of the Phenotype via Histogram ###
-3. Now we're going to view the distribution of the phenotype by making a histogram with the following code
+5. Now we're going to view the distribution of the phenotype by making a histogram with the following code
 ```r
 hist(data$phenotype)
 ```
@@ -96,7 +96,7 @@ And so it should look like this
 The Shapiro-Wilk test is used to determine if a sample data set comes from a population that follows a normal distribution. 
 A low p-value (<0.05) indicates that the data is not normally distributed. 
 
-4. To run a Shapiro-Wilk test 
+6. To run a Shapiro-Wilk test 
 ```r
 shapiro.test(data$phenotype)
 ```
@@ -107,7 +107,7 @@ Results Should Look Like This:
 ### Transform The Phenotype in R ###
 Our results from the Shapiro-Wilk test show us that our histogram was not normally distributed because our p-value (0.0001424) was <0.05. So we need transform our phenotype to be normally distributed. 
 
-5. Rank Normalized Phenotype
+7. Rank Normalized Phenotype
 ```r 
 phenoRN = RankNorm(data$phenotype)
 hist(phenoRN)
@@ -116,7 +116,7 @@ Results Should Look Like This:
 
 ![PhenoRN](https://github.com/user-attachments/assets/89b78ce1-092d-489b-a613-f3a952bcde8d)
 
-6. Let's run another Shapiro-Wilk test on our Rank Normalized data to verify that our phenotype is normally distributed. 
+8. Let's run another Shapiro-Wilk test on our Rank Normalized data to verify that our phenotype is normally distributed. 
 ```r
 shapiro.test(phenoRN)
 ```
@@ -126,7 +126,7 @@ Results Should Look Like This:
 <img width="352" alt="PhenoRN Shapiro Wilk" src="https://github.com/user-attachments/assets/d14ca933-5fa2-4ca0-b0a2-64188a433d51" />
 
 The Shapiro-Wilk test shows that our phenotype is normally distributed because the p-value is greater than 0.05
-7. Now we want to write the rank-normalized phenotype to a file for plink2. Run the command below:
+9. Now we want to write the rank-normalized phenotype to a file for plink2. Run the command below:
 
 To write rank-normalized phenotype to file for plink2:
 ```r
@@ -137,7 +137,7 @@ The "sample_phenotype_RNphenotype.txt" file will be created in the home folder.
 
 ### Genotype PCA ###
 
-8. Now, let's use linkage disequilibrium to "trim" our SNPs down. This will find the "Functional" SNP (Or SNPs) in an LD block.
+10. Now, let's use linkage disequilibrium to "trim" our SNPs down. This will find the "Functional" SNP (Or SNPs) in an LD block.
 ```r
 system("plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 ```
@@ -153,7 +153,7 @@ You should also have the following files: plink2.log, plink2.prune.in, and plink
 <img width="617" alt="Screen Shot 2025-04-02 at 4 20 07 PM" src="https://github.com/user-attachments/assets/7c305ef9-f90a-4847-8cea-c02bfb96caff" />
 
 
-9. Calculate ten Principal Components (PCs) using our pruned SNP set. This helps us account for population structure in further analyses.
+11. Calculate ten Principal Components (PCs) using our pruned SNP set. This helps us account for population structure in further analyses.
 ```r
 system("plink2 --bfile genotypes --extract plink2.prune.in --pca 10")
 ```
@@ -174,7 +174,7 @@ You should also have the following files: plink2.eigenval and plink2.eigenvec
 <img width="729" alt="Screen Shot 2025-04-02 at 4 29 21 PM" src="https://github.com/user-attachments/assets/e8102bed-0ed2-4173-b373-0fb18f43040d" />
 
 
-10. Let's plot the PCs!
+12. Let's plot the PCs!
 ```r
 pcs = fread("plink2.eigenvec")
 ggplot(pcs, aes(x=PC1,y=PC2)) + geom_point()
@@ -184,7 +184,7 @@ Your resulting plot should look like this:
 
 <img width="563" alt="Screenshot 2025-04-02 at 9 18 18 AM" src="https://github.com/user-attachments/assets/e9f13244-0ad2-40b6-ae47-eb2d43085258" />
 
-11. Let's make it pretty(But also more functional). The following commands will color each population differently:
+13. Let's make it pretty(But also more functional). The following commands will color each population differently:
 
 ```r
 popinfo = fread("genotypes_popinfo.txt")
@@ -197,7 +197,7 @@ Now, we have this plot:
 <img width="557" alt="Screenshot 2025-04-02 at 9 22 28 AM" src="https://github.com/user-attachments/assets/c0f24745-0496-4a42-b434-757e1b19e14d" />
 
 ### Running GWAS ###
-12. GWAS Plink Command
+14. GWAS Plink Command
 ```r
 system("plink2 --bfile genotypes --glm --pheno sample_phenotype_RNphenotype.txt --pheno-name RNphenotype --covar plink2.eigenvec --adjust --out sampleGWAS")
 ```
@@ -279,7 +279,7 @@ Each column means:
 
 **Here is a link for the documentation describing the different files: https://www.cog-genomics.org/plink/2.0/formats#glm_linear**
 
-13. This is the command to create the filtered GWAS
+15. This is the command to create the filtered GWAS
 ```r
 gwas_filtered = fread("sampleGWAS.RNphenotype.glm.linear") %>%
   filter(TEST == "ADD")
@@ -288,7 +288,7 @@ gwas_filtered = fread("sampleGWAS.RNphenotype.glm.linear") %>%
 This is necessary because we are working through a boat load of data, so some devices may crash if this step is avoided.
 
 ### Creating a Manhattan Plot in R ###
-14. Filter GWAS data (We need to filter the GWAS data so that it only plots data where the Test column is equal to "Add")
+16. Filter GWAS data (We need to filter the GWAS data so that it only plots data where the Test column is equal to "Add")
 
 ```r
 # This is the command to create the filtered GWAS
@@ -297,7 +297,7 @@ gwas_filtered = fread("sampleGWAS.RNphenotype.glm.linear") %>%
 ```
 
 ### How to create a Manhattan Plot ###
-15. To create a Manhattan Plot run the following command. 
+17. To create a Manhattan Plot run the following command. 
 ```r
 library(qqman)
 manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
@@ -309,7 +309,7 @@ In the plot section you should see the following (This command can take up to 5-
 **A Manhattan Plot is used in GWAS to display significant genetic associations between SNPs and a phenotype. Each black or grey dot represents a SNP. The x-axis shows which chromosome a SNP is located. The y-axis shows the significance with more significant SNPs being higher on the plot. The blue line (-log10(p) = 5) represents a significance threshold. The red line (-log10(p) = 8) is a genome-wide significance threshold.** 
 
 ### How to create a QQ Plot ###
-16. To create a QQ Plot run the following command.
+18. To create a QQ Plot run the following command.
 ```r
 qq(gwas_filtered$P)
 ```
