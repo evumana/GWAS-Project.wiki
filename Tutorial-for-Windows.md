@@ -95,6 +95,7 @@ And so it should look like this
 ### Shapiro-Wilk Test ###
 The Shapiro-Wilk test is used to determine if a sample data set comes from a population that follows a normal distribution. 
 A low p-value (<0.05) indicates that the data is not normally distributed. 
+
 4. To run a Shapiro-Wilk test 
 ```r
 shapiro.test(data$phenotype)
@@ -146,7 +147,7 @@ system("plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 
 `--indep-pairwise 500kb 0.1` tells plink that pairs of variants in the current window with a squared correlation greater than the threshold (0.1) are noted in the "plink2.prune.in" file and the IDS of all excluded variants (ones that did not reach the threshold) are written to the "plink2.prune.out" file.
 
-After running step 1 you should have a similar message to the screenshot down below. 
+After running step 8 you should have a similar message to the screenshot down below. 
 You should also have the following files: plink2.log, plink2.prune.in, and plink2.prune.out
 
 <img width="617" alt="Screen Shot 2025-04-02 at 4 20 07 PM" src="https://github.com/user-attachments/assets/7c305ef9-f90a-4847-8cea-c02bfb96caff" />
@@ -164,7 +165,7 @@ system("plink2 --bfile genotypes --extract plink2.prune.in --pca 10")
 
 `--pca 10` extracts the top 10 principal components of the variance standardized relationship. PCA shows the similarities between groups of samples in a dataset. 
 
-After running step 2 you should have a similar message to the screenshot down below. 
+After running step 9 you should have a similar message to the screenshot down below. 
 You should also have the following files: plink2.eigenval and plink2.eigenvec
 
 <img width="656" alt="Screen Shot 2025-04-02 at 4 28 38 PM" src="https://github.com/user-attachments/assets/368fe285-7aa3-47c9-8411-3441142b54e9" />
