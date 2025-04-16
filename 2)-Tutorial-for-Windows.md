@@ -47,19 +47,19 @@ If you've made it this far, great job!
 # Coding and Data Visualization in R
 
 ### **VERY IMPORTANT STEP DO NOT SKIP**
-For R to work correctly, you must make sure that you have all of your files in one place, including plink2, and you must set your working directory to that one place. For example your working directory could look something like this:
+- For R to work correctly, you MUST make sure that you have all of your files in one place, including plink2, and you must set your working directory to that one place. For example your working directory could look something like this:
 
 ```r
 C:\Users\Your_Name\OneDrive - Loyola University Chicago\Desktop\New_GWAS_Workshop\New_GWAS_Workshop
 ```
-**Make sure you unzipped your New_GWAS_Workshop.zip file by right clicking it and clicking "extract all here"**
+_**Make sure you unzipped your New_GWAS_Workshop.zip file by right clicking it and clicking "extract all here"**_
 
-Set your working directory with this line of code at the top of your empty R script:
+- Set your working directory with this line of code at the top of your empty R script:
 ```r
 setwd("C:/Users/Your_Name/OneDrive - Loyola University Chicago/Desktop/New_GWAS_Workshop/New_GWAS_Workshop")
 ```
 
-**Again, this is just an example of a directory, please copy and paste your own directory using your file explorer**
+_**Again, this is just an example of a directory, please copy and paste your own directory using your file explorer**_
 
 ### Next, let's install some necessary libraries.
 1. On the bottom right tab of your R Studio window, look for the "Packages" tab. Search and install the following libraries by checking the box next to them: data.table, dpylr, ggplot2, RNOmni. If they do not show up, press the "Install" button in that tab and search for the library names in the blank line, then hit install.
@@ -70,6 +70,7 @@ library(dplyr)
 library(ggplot2)
 library(RNOmni)
 ```
+
 Now, we're ready to work with the data
 
 ### Examine the Distribution of the Phenotype in R ###
@@ -89,12 +90,13 @@ Your results should look like this:
 ```r
 hist(data$phenotype)
 ```
+
 And so it should look like this
 ![Rplot](https://github.com/user-attachments/assets/bb1ed10e-8d2b-406a-b092-61d6e0d05d03)
 
 ### Shapiro-Wilk Test ###
-The Shapiro-Wilk test is used to determine if a sample data set comes from a population that follows a normal distribution. 
-A low p-value (<0.05) indicates that the data is not normally distributed. 
+_The Shapiro-Wilk test is used to determine if a sample data set comes from a population that follows a normal distribution. _
+_A low p-value (<0.05) indicates that the data is not normally distributed._ 
 
 6. To run a Shapiro-Wilk test 
 ```r
@@ -105,7 +107,7 @@ Results Should Look Like This:
 <img width="661" alt="Screen Shot 2025-03-26 at 3 32 04 PM" src="https://github.com/user-attachments/assets/50c0d73e-65e8-43e4-b567-bd3e739bfba8" />
 
 ### Transform The Phenotype in R ###
-Our results from the Shapiro-Wilk test show us that our histogram was not normally distributed because our p-value (0.0001424) was <0.05. So we need transform our phenotype to be normally distributed. 
+_Our results from the Shapiro-Wilk test show us that our histogram was not normally distributed because our p-value (0.0001424) was <0.05. So we need transform our phenotype to be normally distributed. _
 
 7. Rank Normalized Phenotype
 ```r 
@@ -125,7 +127,8 @@ Results Should Look Like This:
 
 <img width="352" alt="PhenoRN Shapiro Wilk" src="https://github.com/user-attachments/assets/d14ca933-5fa2-4ca0-b0a2-64188a433d51" />
 
-The Shapiro-Wilk test shows that our phenotype is normally distributed because the p-value is greater than 0.05
+_The Shapiro-Wilk test shows that our phenotype is normally distributed because the p-value is greater than 0.05_
+
 9. Now we want to write the rank-normalized phenotype to a file for plink2. Run the command below:
 
 To write rank-normalized phenotype to file for plink2:
@@ -143,9 +146,9 @@ system("plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 ```
 **Here is an explanation of each PLINK option we used:**
 
-`--bile` tells plink your data files that begin with genotypes are in binary format
+_`--bile` tells plink your data files that begin with genotypes are in binary format_
 
-`--indep-pairwise 500kb 0.1` tells plink that pairs of variants in the current window with a squared correlation greater than the threshold (0.1) are noted in the "plink2.prune.in" file and the IDS of all excluded variants (ones that did not reach the threshold) are written to the "plink2.prune.out" file.
+_`--indep-pairwise 500kb 0.1` tells plink that pairs of variants in the current window with a squared correlation greater than the threshold (0.1) are noted in the "plink2.prune.in" file and the IDS of all excluded variants (ones that did not reach the threshold) are written to the "plink2.prune.out" file._
 
 After running step 8 you should have a similar message to the screenshot down below. 
 You should also have the following files: plink2.log, plink2.prune.in, and plink2.prune.out
@@ -154,16 +157,18 @@ You should also have the following files: plink2.log, plink2.prune.in, and plink
 
 
 11. Calculate ten Principal Components (PCs) using our pruned SNP set. This helps us account for population structure in further analyses.
+
 ```r
 system("plink2 --bfile genotypes --extract plink2.prune.in --pca 10")
 ```
+
 **Here is an explanation of each PLINK option we used:**
 
-`--bile` tells plink your data files that begin with genotypes are in binary format
+_`--bile` tells plink your data files that begin with genotypes are in binary format_
 
-`--extract` accepts a text input file that contains a list of variant IDS
+_`--extract` accepts a text input file that contains a list of variant IDS_
 
-`--pca 10` extracts the top 10 principal components of the variance standardized relationship. PCA shows the similarities between groups of samples in a dataset. 
+_`--pca 10` extracts the top 10 principal components of the variance standardized relationship. PCA shows the similarities between groups of samples in a dataset. _
 
 After running step 9 you should have a similar message to the screenshot down below. 
 You should also have the following files: plink2.eigenval and plink2.eigenvec
@@ -203,13 +208,13 @@ system("plink2 --bfile genotypes --glm --pheno sample_phenotype_RNphenotype.txt 
 ```
 
 **Here is an explanation of each option used for the GWAS PLINK command:**
-- bfile: Tells plink your data files that begin with genotypes are in binary format 
-- glm: Tells plink to conduct association analyses to determine if theres a relationship between genetic variations. 
-- pheno: Tells plink the phenotype is located in a separate phenotype file
-- pheno-name: Tells plink the column heading of the phenotype to use in the phenotype file (RNphenotype)
-- covar: Tells plink the file to load covariates from. 
-- adjust: Tells plink to adjust the p-values for each SNP using various multiple-testing correction methods. 
-- out: Tells plink the text to begin
+_- bfile: Tells plink your data files that begin with genotypes are in binary format _
+_- glm: Tells plink to conduct association analyses to determine if theres a relationship between genetic variations. _
+_- pheno: Tells plink the phenotype is located in a separate phenotype file_
+_- pheno-name: Tells plink the column heading of the phenotype to use in the phenotype file (RNphenotype)_
+_- covar: Tells plink the file to load covariates from. _
+_- adjust: Tells plink to adjust the p-values for each SNP using various multiple-testing correction methods. _
+_- out: Tells plink the text to begin_
 
 ### GWAS Output ###
 Three output files will be produced: _sampleGWAS.log_ _sampleGWAS.RNphenotype.glm.linear_ _sampleGWAS.RNphenotype.glm.linear.adjusted_
@@ -220,62 +225,62 @@ The .glm.linear file contains the results of the linear regression for each SNP
 
 **Each column means:**
 
-`#CHROM` Chromosome code
+_`#CHROM` Chromosome code_
 
-`POS` Base-pair coordinate
+_`POS` Base-pair coordinate_
 
-`ID` Variant ID
+_`ID` Variant ID_
 
-`REF` Reference allele
+_`REF` Reference allele_
 
-`ALT` Alternate allele 1
+_`ALT` Alternate allele 1_
 
-`PROVISIONAL_REF?` Reports whether REF allele is provisional
+_`PROVISIONAL_REF?` Reports whether REF allele is provisional_
 
-`A1` Counted allele in regression
+_`A1` Counted allele in regression_
 
-`OMITTED A1_FREQ` Omitted allele
+_`OMITTED A1_FREQ` Omitted allele_
 
-`TEST` Test identifier
+_`TEST` Test identifier_
 
-`OBS_CT` Number of samples in regression 
+_`OBS_CT` Number of samples in regression _
 
-`BETA` Regression coefficient (for A1 allele)
+_`BETA` Regression coefficient (for A1 allele)_
 
-`SE` Standard error of log-odds (i.e. beta)
+_`SE` Standard error of log-odds (i.e. beta)_
 
-`T_STAT` t-statistic for linear regression
+_`T_STAT` t-statistic for linear regression_
 
-`P` Asymptotic p-value for T/chisq-stat
+_`P` Asymptotic p-value for T/chisq-stat_
 
-`ERRCODE` When result is 'NA', an error code describing the reason
+_`ERRCODE` When result is 'NA', an error code describing the reason_
 
-The `.glm.linear.adjusted` file contains adjusted p-values for each SNP sorted by most significance
+_The `.glm.linear.adjusted` file contains adjusted p-values for each SNP sorted by most significance_
 
 ![image](https://github.com/user-attachments/assets/bd39418f-3a94-4caf-b59b-9360d0496935)
 Each column means: 
 
-`#CHROM` Chromosome code
+_`#CHROM` Chromosome code_
 
-`ID` Base-pair coordinate
+_`ID` Base-pair coordinate_
 
-`A1` Counted allele in regression
+_`A1` Counted allele in regression_
 
-`UNADJ` Unadjusted p-value
+_`UNADJ` Unadjusted p-value_
 
-`GC` Devlin & Roeder (1999) genomic control corrected p-value
+_`GC` Devlin & Roeder (1999) genomic control corrected p-value_
 
-`BONF` Bonferroni correction
+_`BONF` Bonferroni correction_
 
-`HOLM` Holm-Bonferroni (1979) adjusted p-value
+_`HOLM` Holm-Bonferroni (1979) adjusted p-value_
 
-`SIDAK_SS` Šidák single-step adjusted p-value
+_`SIDAK_SS` Šidák single-step adjusted p-value_
 
-`SIDAK_SD` Šidák step-down adjusted p-value 
+_`SIDAK_SD` Šidák step-down adjusted p-value _
 
-`FDR_BH` Benjamini & Hochberg (1995) step-up false discovery control
+_`FDR_BH` Benjamini & Hochberg (1995) step-up false discovery control_
 
-`FDR_BY` Benhamini & Yekutieli (2001) step-up false discovery control
+_`FDR_BY` Benhamini & Yekutieli (2001) step-up false discovery control_
 
 **Here is a link for the documentation describing the different files: https://www.cog-genomics.org/plink/2.0/formats#glm_linear**
 
@@ -298,18 +303,21 @@ gwas_filtered = fread("sampleGWAS.RNphenotype.glm.linear") %>%
 
 ### How to create a Manhattan Plot ###
 17. To create a Manhattan Plot run the following command. 
+
 ```r
 library(qqman)
 manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
 ```
+
 In the plot section you should see the following (This command can take up to 5-10 minutes to run): 
 
 ![Manhattan Plot](https://github.com/user-attachments/assets/58b96b41-33bc-4b4c-a3a5-1e3bc934e5fb)
 
-**A Manhattan Plot is used in GWAS to display significant genetic associations between SNPs and a phenotype. Each black or grey dot represents a SNP. The x-axis shows which chromosome a SNP is located. The y-axis shows the significance with more significant SNPs being higher on the plot. The blue line (-log10(p) = 5) represents a significance threshold. The red line (-log10(p) = 8) is a genome-wide significance threshold.** 
+_A Manhattan Plot is used in GWAS to display significant genetic associations between SNPs and a phenotype. Each black or grey dot represents a SNP. The x-axis shows which chromosome a SNP is located. The y-axis shows the significance with more significant SNPs being higher on the plot. The blue line (-log10(p) = 5) represents a significance threshold. The red line (-log10(p) = 8) is a genome-wide significance threshold._
 
 ### How to create a QQ Plot ###
 18. To create a QQ Plot run the following command.
+
 ```r
 qq(gwas_filtered$P)
 ```
@@ -318,6 +326,6 @@ In the plot section you should see the following:
 
 
 **What is a qq plot?**
-- A QQ plot allows us to visually test if a dataset is normally distributed. The x-axis represents the points of a standard normal distribution, and the y-axis represents the points of the data. If the data is normally distributed the points will cluster around a straight line. If the data is not from the same distribution the points will deviate from the straight line. This indicates the differences in the distribution. 
+_A QQ plot allows us to visually test if a dataset is normally distributed. The x-axis represents the points of a standard normal distribution, and the y-axis represents the points of the data. If the data is normally distributed the points will cluster around a straight line. If the data is not from the same distribution the points will deviate from the straight line. This indicates the differences in the distribution. _
 
 **We will now be moving over to LocusZoom! Please proceed to the LocusZoom wiki page**
