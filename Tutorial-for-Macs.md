@@ -270,16 +270,13 @@ Each column means:
 
 Here is a link for the documentation describing the different files: https://www.cog-genomics.org/plink/2.0/formats#glm_linear
 
-## This is the command to create the filtered GWAS
-gwas_filtered <- fread("sampleGWAS.RNphenotype.glm.linear") %>%
-  filter(TEST == "ADD")
 
-This is necessary because we are working through a boat load of data, so some devices may crash if this step is avoided.
 
 
 # Creating a Manhattan Plot in R
 ## Filter GWAS data
 - We need to filter the GWAS data so that it only plots data where the Test column is equal to "Add"
+- This is necessary because we are working through a boat load of data, so some devices may crash if this step is avoided.
 
 ```r
 # This is the command to create the filtered GWAS
@@ -297,6 +294,8 @@ manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
 - This command can take up to 5-10 minutes to run. 
 
 ![Manhattan Plot](https://github.com/user-attachments/assets/58b96b41-33bc-4b4c-a3a5-1e3bc934e5fb)
+
+
 A Manhattan Plot is used in GWAS to display significant genetic associations between SNPs and a phenotype. Each black or grey dot represents a SNP. The x-axis shows which chromosome a SNP is located. The y-axis shows the significance with more significant SNPs being higher on the plot. The blue line (-log10(p) = 5) represents a significance threshold. The red line (-log10(p) = 8) is a genome-wide significance threshold. 
 
 ## How to create a QQ Plot
