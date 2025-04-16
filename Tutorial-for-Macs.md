@@ -306,7 +306,30 @@ qq(gwas_filtered$P)
 - In the plot section you should see the following:
 <img width="419" alt="image" src="https://github.com/user-attachments/assets/d49bb433-a1df-47f1-9ce5-4057bd2f257b" />
 
+What is a qq plot?
+- A QQ plot allows us to visually test if a dataset is normally distributed. The x-axis represents the points of a standard normal distribution, and the y-axis represents the points of the data. If the data is normally distributed the points will cluster around a straight line. If the data is not from the same distribution the points will deviate from the straight line. This indicates the differences in the distribution. 
 
 ## LocusZoom
 
 - Now go to the LocusZoom page and follow the tutorial and come back to make the Boxplot
+
+## Making a boxplot of top SNP using R for Macs
+
+```r
+system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --snp 5:96954943:C:T --recode A --out rs7705093_genotypes")
+
+gts = fread("rs7705093_genotypes.raw")
+pts = fread("sample_phenotype_RNphenotype.txt")
+
+names(pts)
+names(gts)
+merged = merge(pts, gts, by ="IID")
+
+boxplot(merged$RNphenotype~merged$`5:96954943:C:T_C`,
+        ylab = "Rank-normalized phenotype",
+        xlab = "rs7705093 genotype")
+```
+
+- Results 
+
+![image](https://github.com/user-attachments/assets/cf132e44-8b2a-497c-b37d-1ae0757a36ac)
