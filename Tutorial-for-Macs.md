@@ -279,7 +279,7 @@ Here is a link for the documentation describing the different files: https://www
 - This is necessary because we are working through a boat load of data, so some devices may crash if this step is avoided.
 
 ```r
-# This is the command to create the filtered GWAS
+## This is the command to create the filtered GWAS
 gwas_filtered <- fread("sampleGWAS.RNphenotype.glm.linear") %>%
   filter(TEST == "ADD")
 ```
@@ -298,7 +298,7 @@ manhattan(gwas_filtered,chr="#CHROM",bp="POS",snp="ID")
 
 A Manhattan Plot is used in GWAS to display significant genetic associations between SNPs and a phenotype. Each black or grey dot represents a SNP. The x-axis shows which chromosome a SNP is located. The y-axis shows the significance with more significant SNPs being higher on the plot. The blue line (-log10(p) = 5) represents a significance threshold. The red line (-log10(p) = 8) is a genome-wide significance threshold. 
 
-## How to create a QQ Plot
+# Creating a QQ Plot in R
 - To create a QQ Plot run the following command.
 ```r
 qq(gwas_filtered$P)
@@ -309,11 +309,11 @@ qq(gwas_filtered$P)
 What is a qq plot?
 - A QQ plot allows us to visually test if a dataset is normally distributed. The x-axis represents the points of a standard normal distribution, and the y-axis represents the points of the data. If the data is normally distributed the points will cluster around a straight line. If the data is not from the same distribution the points will deviate from the straight line. This indicates the differences in the distribution. 
 
-## LocusZoom
+# LocusZoom
 
 - Now go to the LocusZoom page and follow the tutorial and come back to make the Boxplot
 
-## Making a boxplot of top SNP using R for Macs
+# Making a boxplot of top SNP using R for Macs
 
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --snp 5:96954943:C:T --recode A --out rs7705093_genotypes")
