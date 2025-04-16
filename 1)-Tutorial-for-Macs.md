@@ -320,3 +320,5 @@ boxplot(merged$RNphenotype~merged$`5:96954943:C:T_C`,
 ![image](https://github.com/user-attachments/assets/cf132e44-8b2a-497c-b37d-1ae0757a36ac)
 
 Great! We have a box plot. What is this actually showing us? Well, we are looking at a representation showing the distribution of phenotypes for each genotype group at our SNP. the "0" box is homozygous for the major allele, the "1" box is heterozygous, and the "2" box is homozygous for the minor allele.
+
+Congratulations on completing the tutorial! Feel free to review anything you're unsure of, and move to the problem set whenever you feel ready. We will be running through the same steps as this tutorial with some new data. Good luck!
