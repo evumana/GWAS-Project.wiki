@@ -1,20 +1,3 @@
-# Install R and R Studio
-
-- R is available for Linux, Windows, and Mac OS
-- The first step is to download R: https://www.r-project.org/about.html
-- Then we can download R Studio: https://posit.co/downloads/
-- Download R Studio Desktop, the free open source edition. 
-
-# Download GWAS data
-- Download and unzip the file called New GWAs Workshop.zip from the home page of this repo, then place it on your desktop.
-
-# How to install PLINK2
-PLINK2 is available for Linux, Windows, and Mac OS
-
-- Go to the PLINK2 installation website: https://www.cog-genomics.org/plink/2.0/
-- Download the appropriate PLINK2 installation file based on your device. 
-- After the file has downloaded, unzip it. Move the **plink2** file to the previous folder with the GWAS data
-
 # How to test PLINK2
 ## For Mac users, open the terminal application and enter the following commands
 ```sh
@@ -32,6 +15,8 @@ cd /Desktop/New_Gwas_workshop/
 <img width="476" alt="Screenshot 2025-03-26 at 8 41 50 AM" src="https://github.com/user-attachments/assets/f84b2538-bf29-4563-b365-d664f8b77c56" />
 
 # What each file contains 
+- To view files on Mac open with text edit.
+
 ## PLINK2 .fam file
 Headers:
 1. Family ID ('FID')
