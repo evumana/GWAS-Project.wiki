@@ -150,7 +150,7 @@ _`--bile` tells plink your data files that begin with genotypes are in binary fo
 
 _`--indep-pairwise 500kb 0.1` tells plink that pairs of variants in the current window with a squared correlation greater than the threshold (0.1) are noted in the "plink2.prune.in" file and the IDS of all excluded variants (ones that did not reach the threshold) are written to the "plink2.prune.out" file._
 
-After running step 8 you should have a similar message to the screenshot down below. 
+After running step 10 you should have a similar message to the screenshot down below. 
 You should also have the following files: plink2.log, plink2.prune.in, and plink2.prune.out
 
 <img width="617" alt="Screen Shot 2025-04-02 at 4 20 07 PM" src="https://github.com/user-attachments/assets/7c305ef9-f90a-4847-8cea-c02bfb96caff" />
@@ -170,7 +170,7 @@ _`--extract` accepts a text input file that contains a list of variant IDS_
 
 _`--pca 10` extracts the top 10 principal components of the variance standardized relationship. PCA shows the similarities between groups of samples in a dataset. _
 
-After running step 9 you should have a similar message to the screenshot down below. 
+After running step 11 you should have a similar message to the screenshot down below. 
 You should also have the following files: plink2.eigenval and plink2.eigenvec
 
 <img width="656" alt="Screen Shot 2025-04-02 at 4 28 38 PM" src="https://github.com/user-attachments/assets/368fe285-7aa3-47c9-8411-3441142b54e9" />
@@ -201,6 +201,9 @@ Now, we have this plot:
 
 <img width="557" alt="Screenshot 2025-04-02 at 9 22 28 AM" src="https://github.com/user-attachments/assets/c0f24745-0496-4a42-b434-757e1b19e14d" />
 
+**Here is an explanation of PCA (Principal Component Analysis)**
+_PCA is a technique used to linearly transform the data into a coordinate system for the sake of reducing dimensionality (or simplifying data visualization) and allowing variations in the data to be easily detected_
+
 ### Running GWAS ###
 14. GWAS Plink Command
 ```r
@@ -208,13 +211,13 @@ system("plink2 --bfile genotypes --glm --pheno sample_phenotype_RNphenotype.txt 
 ```
 
 **Here is an explanation of each option used for the GWAS PLINK command:**
-_- bfile: Tells plink your data files that begin with genotypes are in binary format _
-_- glm: Tells plink to conduct association analyses to determine if theres a relationship between genetic variations. _
-_- pheno: Tells plink the phenotype is located in a separate phenotype file_
-_- pheno-name: Tells plink the column heading of the phenotype to use in the phenotype file (RNphenotype)_
-_- covar: Tells plink the file to load covariates from. _
-_- adjust: Tells plink to adjust the p-values for each SNP using various multiple-testing correction methods. _
-_- out: Tells plink the text to begin_
+- bfile: Tells plink your data files that begin with genotypes are in binary format
+- glm: Tells plink to conduct association analyses to determine if theres a relationship between genetic variations.
+- pheno: Tells plink the phenotype is located in a separate phenotype file
+- pheno-name: Tells plink the column heading of the phenotype to use in the phenotype file (RNphenotype)
+- covar: Tells plink the file to load covariates from.
+- adjust: Tells plink to adjust the p-values for each SNP using various multiple-testing correction methods.
+- out: Tells plink the text to begin
 
 ### GWAS Output ###
 Three output files will be produced: _sampleGWAS.log_ _sampleGWAS.RNphenotype.glm.linear_ _sampleGWAS.RNphenotype.glm.linear.adjusted_
@@ -258,6 +261,7 @@ _`ERRCODE` When result is 'NA', an error code describing the reason_
 _The `.glm.linear.adjusted` file contains adjusted p-values for each SNP sorted by most significance_
 
 ![image](https://github.com/user-attachments/assets/bd39418f-3a94-4caf-b59b-9360d0496935)
+
 Each column means: 
 
 _`#CHROM` Chromosome code_
