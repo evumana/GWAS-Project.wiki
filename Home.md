@@ -19,15 +19,14 @@ Welcome to the GWAS-Project wiki!
 - Download R Studio Desktop, the free open source edition. 
 
 # Download GWAS data
-- Download and unzip the file called New GWAs Workshop.zip from the home page of this repo, then place it on your desktop.
+- Download and unzip the file called New_GWAS_Workshop.zip from the home page of this repo, then place it on your desktop.
 
 # How to install PLINK2
 PLINK2 is available for Linux, Windows, and Mac OS
 
 - Go to the PLINK2 installation website: https://www.cog-genomics.org/plink/2.0/
 - Download the appropriate PLINK2 installation file based on your device. 
-- After the file has downloaded, unzip it. Move the **plink2** file to the previous folder with the GWAS data
-
+- After the file has downloaded, unzip it. Move the **plink2** file to the previous folder with the GWAS data, named "New_GWAS_Workshop"
 # How to test PLINK2
 
 ## For Windows users, open your command prompt application. 
