@@ -217,7 +217,7 @@ system("plink2 --bfile genotypes --glm --pheno sample_phenotype_RNphenotype.txt 
 - pheno-name: Tells plink the column heading of the phenotype to use in the phenotype file (RNphenotype)
 - covar: Tells plink the file to load covariates from.
 - adjust: Tells plink to adjust the p-values for each SNP using various multiple-testing correction methods.
-- out: Tells plink the text to begin
+- out: Tells plink the text to begin each output file as "sampleGWAS"
 
 ### GWAS Output ###
 Three output files will be produced: _sampleGWAS.log_ _sampleGWAS.RNphenotype.glm.linear_ _sampleGWAS.RNphenotype.glm.linear.adjusted_
