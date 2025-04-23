@@ -168,7 +168,7 @@ _`--bile` tells plink your data files that begin with genotypes are in binary fo
 
 _`--extract` accepts a text input file that contains a list of variant IDS_
 
-_`--pca 10` extracts the top 10 principal components of the variance standardized relationship. PCA shows the similarities between groups of samples in a dataset. _
+_`--pca 10` extracts the top 10 principal components of the variance standardized relationship. PCA shows the similarities between groups of samples in a dataset._
 
 After running step 11 you should have a similar message to the screenshot down below. 
 You should also have the following files: plink2.eigenval and plink2.eigenvec
@@ -202,6 +202,7 @@ Now, we have this plot:
 <img width="557" alt="Screenshot 2025-04-02 at 9 22 28 AM" src="https://github.com/user-attachments/assets/c0f24745-0496-4a42-b434-757e1b19e14d" />
 
 **Here is an explanation of PCA (Principal Component Analysis)**
+
 _PCA is a technique used to linearly transform the data into a coordinate system for the sake of reducing dimensionality (or simplifying data visualization) and allowing variations in the data to be easily detected_
 
 ### Running GWAS ###
@@ -280,7 +281,7 @@ _`HOLM` Holm-Bonferroni (1979) adjusted p-value_
 
 _`SIDAK_SS` Šidák single-step adjusted p-value_
 
-_`SIDAK_SD` Šidák step-down adjusted p-value _
+_`SIDAK_SD` Šidák step-down adjusted p-value_
 
 _`FDR_BH` Benjamini & Hochberg (1995) step-up false discovery control_
 
@@ -351,7 +352,8 @@ boxplot(merged$RNphenotype~merged$`5:96954943:C:T_C`,
         ylab = "Rank-normalized phenotype",
         xlab = "rs7705093 genotype")
 ```
-The results should look like this
+The results should look like this:
+
 <img width="445" alt="image" src="https://github.com/user-attachments/assets/84a2a0fa-d871-437c-851f-e91324fef020" />
 
 Great! We have a box plot. What is this actually showing us? Well, we are looking at a representation showing the distribution of phenotypes for each genotype group at our SNP. the "0" box is homozygous for the major allele, the "1" box is heterozygous, and the "2" box is homozygous for the minor allele.
