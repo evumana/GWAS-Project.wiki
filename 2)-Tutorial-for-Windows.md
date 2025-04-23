@@ -332,4 +332,29 @@ In the plot section you should see the following:
 **What is a qq plot?**
 _A QQ plot allows us to visually test if a dataset is normally distributed. The x-axis represents the points of a standard normal distribution, and the y-axis represents the points of the data. If the data is normally distributed the points will cluster around a straight line. If the data is not from the same distribution the points will deviate from the straight line. This indicates the differences in the distribution. _
 
-**We will now be moving over to LocusZoom! Please proceed to the LocusZoom wiki page**
+**We will now be moving over to LocusZoom! Please proceed to the LocusZoom wiki page. After completing the LocusZoom work, please return to this tutorial to make a boxplot**
+
+### How to create a boxplot of the top SNP ###
+19. Please input the following code:
+```r
+system(plink2 --bfile --snp 5:96954943:C:T --recode A --out rs7705093_genotypes")
+
+gts = fread(rs7705093_genotypes.raw)
+pts = fread(sample_phenotype_RNphenotype.txt)
+
+# the data must be merged because variable lengths differ
+names(pts)
+names(gts)
+merged = merge(pts, gts, by ="IID")
+
+boxplot(merged$RNphenotype~merged$`5:96954943:C:T_C`,
+        ylab = "Rank-normalized phenotype",
+        xlab = "rs7705093 genotype")
+```
+The results should look like this
+<img width="445" alt="image" src="https://github.com/user-attachments/assets/84a2a0fa-d871-437c-851f-e91324fef020" />
+
+Great! We have a box plot. What is this actually showing us? Well, we are looking at a representation showing the distribution of phenotypes for each genotype group at our SNP. the "0" box is homozygous for the major allele, the "1" box is heterozygous, and the "2" box is homozygous for the minor allele.
+
+
+
