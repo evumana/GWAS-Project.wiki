@@ -203,7 +203,8 @@ Now, we have this plot:
 
 **Here is an explanation of PCA (Principal Component Analysis)**
 
-_PCA is a technique used to linearly transform the data into a coordinate system for the sake of reducing dimensionality (or simplifying data visualization) and allowing variations in the data to be easily detected_
+_PCA is a technique used to linearly transform the data into a coordinate system for the sake of reducing dimensionality (or simplifying data visualization) and allowing variations in the data to be easily detected. In our example, the different groups are different geographical ancestries- the YRI group is from Yaruba, an African line of descent, and the rest are of European descent. This helps us account for differences in genetic ancetries.
+
 
 ### Running GWAS ###
 14. GWAS Plink Command
