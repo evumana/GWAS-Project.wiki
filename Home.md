@@ -4,6 +4,8 @@ Welcome to the GWAS-Project wiki!
 
 The data points you will be working with is representative of LU Wolf's spirit! The population in this study is a population of LU Wolves. We are studying their genotypes to find which SNPs of the genome contribute most to a LU Wolf's spirit. In other words, instead of an actual phenotype, for every figurative number imagine that it is a quantification of how much (or how little) LU Wolf's spirit has!
 
+**Another Disclaimer:** PLEASE DO NOT SKIP AROUND THE TUTORIAL. OTHERWISE SOME STEPS MAY NOT WORK!!!!
+
 # Genome Wide Association Studies (GWAS)
 - Extremely important tool for examining the relationship between specific genes and phenotypes
 - Examines Single Nucleotide Polymorphisms (SNPs), which are small variations in the genome, and tests for their association with the phenotype being studied. 
