@@ -22,7 +22,7 @@ Welcome to the GWAS-Project wiki!
 - Download and unzip the file called New_GWAS_Workshop.zip from the home page of this repo, then place it on your desktop.
 
 # How to install PLINK2
-PLINK2 is available for Linux, Windows, and Mac OS
+PLINK2 is available for Linux, Windows, and Mac OS. While we are going to be using it through R, it is actually a command line program. So, we will be using system prompts within R studio to run plink when it is ready.
 
 - Go to the PLINK2 installation website: https://www.cog-genomics.org/plink/2.0/
 - Download the appropriate PLINK2 installation file based on your device. 
