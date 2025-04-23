@@ -40,5 +40,5 @@
 ## LocusZoom plot of top hit rs7705093 / 5:96954943:C:T
 ![image](https://github.com/user-attachments/assets/d28c7c8d-0c81-4440-a116-9e60d9b2747a)
 - To show the LD range as depicted by the example, hover over your LocusZoom plot and click _Show Legend_
-- Each color SNP is corresponding to linkage disequilibrium in relation to the chosen SNP. Points that are more red indicate greater linkage disequilibrium. 
+- Each color SNP is corresponding to linkage disequilibrium in relation to the chosen SNP. Points that are more red indicate greater linkage disequilibrium. Points that are more blue indicate the opposite.
 - The "See hits in GWAS catalog" tab will shows us what traits other SNPs in the region have been associated with.
