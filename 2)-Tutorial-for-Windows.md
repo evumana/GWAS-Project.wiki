@@ -275,7 +275,7 @@ _`UNADJ` Unadjusted p-value_
 
 _`GC` Devlin & Roeder (1999) genomic control corrected p-value_
 
-_`BONF` Bonferroni correction_
+_**`BONF` Bonferroni correction**_
 
 _`HOLM` Holm-Bonferroni (1979) adjusted p-value_
 
@@ -318,7 +318,7 @@ In the plot section you should see the following (This command can take up to 5-
 
 ![Manhattan Plot](https://github.com/user-attachments/assets/58b96b41-33bc-4b4c-a3a5-1e3bc934e5fb)
 
-_A Manhattan Plot is used in GWAS to display significant genetic associations between SNPs and a phenotype. Each black or grey dot represents a SNP. The x-axis shows which chromosome a SNP is located. The y-axis shows the significance with more significant SNPs being higher on the plot. The blue line (-log10(p) = 5) represents a significance threshold. The red line (-log10(p) = 8) is a genome-wide significance threshold._
+_A Manhattan Plot is used in GWAS to display significant genetic associations between SNPs and a phenotype. Each black or grey dot represents a SNP. The x-axis shows which chromosome a SNP is located. The y-axis shows the significance with more significant SNPs being higher on the plot. The blue line (-log10(p) = 5) represents a significance threshold. The red line (-log10(p) = 8) is a genome-wide significance threshold. The red line represents the significance threshold after correcting for multiple hypothesis testing using Bonferroni correction._
 
 ### How to create a QQ Plot ###
 18. To create a QQ Plot run the following command.
