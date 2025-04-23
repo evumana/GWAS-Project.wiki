@@ -12,12 +12,10 @@ All required data files are located in the New_Gwas_Workshop folder. We will be 
 
 4. What does the Q-Q plot indicate about the data? Are there potential confounders in the data that indicate further analysis is required?
 
-5.  
+5. Based on the Manhattan Plot, are there any genome-wide significant hits? What test allows you to see this and also correct for multiple hypothesis testing? Explain why. 
 
-6. 
+6. Lets move to LocusZoom. Looking at your top SNPs, is there any functional information known about them? If they're located on or near a gene, which one? How may these loci be functioning in response to Lu Wolf's spirit? Include screenshots from Locuszoom or other appropriate databases in your answer.
 
-7. Lets move to LocusZoom. Looking at your top SNPs, is there any functional information known about them? If they're located on or near a gene, which one? How may these loci be functioning in response to Lu Wolf's spirit? Include screenshots from Locuszoom or other appropriate databases in your answer.
+7. Make a plot and legend of your top hit's genotype vs phenotype. Is the minor allele associated with an increase or decrease in spirit?
 
-8. Make a plot and legend of your top hit's genotype vs phenotype. Is the minor allele associated with an increase or decrease in spirit?
-
-9. An important aspect of research is knowing what to do with your findings. What analyses or experiments could be done to follow up on your findings?
+8. An important aspect of research is knowing what to do with your findings. What analyses or experiments could be done to follow up on your findings?
