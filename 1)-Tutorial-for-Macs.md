@@ -191,6 +191,8 @@ Now, we have this plot:
 
 <img width="557" alt="Screenshot 2025-04-02 at 9 22 28 AM" src="https://github.com/user-attachments/assets/c0f24745-0496-4a42-b434-757e1b19e14d" />
 
+Here is an explanation of PCA (Principal Component Analysis) PCA is a technique used to linearly transform the data into a coordinate system for the sake of reducing dimensionality (or simplifying data visualization) and allowing variations in the data to be easily detected
+
 
 # Running GWAS
 ## GWAS Plink Command for Macs
