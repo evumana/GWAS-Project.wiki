@@ -1,8 +1,11 @@
-Welcome to the GWAS-Project wiki!
+Welcome to the GWAS Workshop 2.0 wiki!
+
+![image](https://github.com/user-attachments/assets/0f75bcbc-8d4c-4bf1-a354-db88c711f724)
+
 
 **Disclaimer:** All of the data in this workshop is imaginary. However, it is reflective of how an actual dataset can look. For the sake of better understanding this workshop (and also for fun), here is the "story," with the data!
 
-The data points you will be working with is representative of LU Wolf's spirit! The population in this study is a population of LU Wolves. We are studying their genotypes to find which SNPs of the genome contribute most to a LU Wolf's spirit. In other words, instead of an actual phenotype, for every figurative number imagine that it is a quantification of how much (or how little) LU Wolf's spirit has!
+The data points you will be working with are representative of LU Wolf's spirit! The population in this study is a population of LU Wolves. We are studying their genotypes to find which SNPs of the genome contribute most to a LU Wolf's spirit. In other words, instead of an actual phenotype, for every figurative number, imagine that it is a quantification of how much (or how little) LU Wolf's spirit has!
 
 **Another Disclaimer:** PLEASE DO NOT SKIP AROUND THE TUTORIAL. OTHERWISE SOME STEPS MAY NOT WORK!!!!
 
