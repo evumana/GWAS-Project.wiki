@@ -92,6 +92,7 @@ hist(data$phenotype)
 ```
 
 And so it should look like this
+
 ![Rplot](https://github.com/user-attachments/assets/bb1ed10e-8d2b-406a-b092-61d6e0d05d03)
 
 ### Shapiro-Wilk Test ###
@@ -203,7 +204,7 @@ Now, we have this plot:
 
 **Here is an explanation of PCA (Principal Component Analysis)**
 
-_PCA is a technique used to linearly transform the data into a coordinate system for the sake of reducing dimensionality (or simplifying data visualization) and allowing variations in the data to be easily detected. In our example, the different groups are different geographical ancestries- the YRI group is from Yaruba, an African line of descent, and the rest are of European descent. This helps us account for differences in genetic ancetries.
+_PCA_ is a technique used to linearly transform the data into a coordinate system for the sake of reducing dimensionality (or simplifying data visualization) and allowing variations in the data to be easily detected. In our example, the data analyzed was taken from the 1000 Genomes Project data set. Samples were taken from 26 different populations with approximately 100 samples within each population. The YRI group is from Yoruba in Ibadan, Nigeria. CEU refers to Northern Europeans from Utah. TSI refers to Tuscans from Italy. GBR refers to British in England and Scotland. FIN refers to Finnish in Finland. 
 
 
 ### Running GWAS ###
@@ -328,6 +329,7 @@ _A Manhattan Plot is used in GWAS to display significant genetic associations be
 qq(gwas_filtered$P)
 ```
 In the plot section you should see the following:
+
 <img width="419" alt="image" src="https://github.com/user-attachments/assets/d49bb433-a1df-47f1-9ce5-4057bd2f257b" />
 
 
