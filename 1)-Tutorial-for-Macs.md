@@ -131,6 +131,7 @@ Results Should Look Like This:
 ```r
 system("~/Desktop/New_Gwas_Workshop/plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 ```
+- The system() function interacts with the computer's operating system. Plink is not an R command but runs through Mac's terminal. Anytime you see this function it passes to the command processor.
 
 **Here is an explanation of each PLINK option we used:**
 
