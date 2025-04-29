@@ -145,6 +145,8 @@ The "sample_phenotype_RNphenotype.txt" file will be created in the home folder.
 ```r
 system("plink2 --bfile genotypes --indep-pairwise 500kb 0.1")
 ```
+- The system() function interacts with the computer's operating system. Plink is not an R command but runs through Window's command prompt. Anytime you see this function it passes to the command processor.
+
 **Here is an explanation of each PLINK option we used:**
 
 _`--bile` tells plink your data files that begin with genotypes are in binary format_
