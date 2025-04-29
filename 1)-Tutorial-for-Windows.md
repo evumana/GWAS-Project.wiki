@@ -361,7 +361,8 @@ The results should look like this:
 
 <img width="445" alt="image" src="https://github.com/user-attachments/assets/84a2a0fa-d871-437c-851f-e91324fef020" />
 
-Great! We have a box plot. What is this actually showing us? Well, we are looking at a representation showing the distribution of phenotypes for each genotype group at our SNP. the "0" box is homozygous for the major allele, the "1" box is heterozygous, and the "2" box is homozygous for the minor allele.
+Great! We have a box plot. What is this actually showing us? Well, we are looking at a representation showing the distribution of phenotypes for each genotype group at our SNP. the "0" box is homozygous for the major allele, the "1" box is heterozygous, and the "2" box is homozygous for the minor allele. The higher the box on the y-axis, the more that allele is associated with the phenotype.
 
+Congratulations on completing the tutorial! Feel free to review anything you're unsure of, and move to the problem set whenever you feel ready. We will be running through the same steps as this tutorial with some new data. Good luck!
 
 
