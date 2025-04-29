@@ -5,8 +5,8 @@ cd /Desktop/New_Gwas_workshop/
 ./plink
 ```
 - If you get a security issue during any point in this process on Mac, go to settings -> privacy and security -> security
-- Click open
-- Click open anyway next to the plink notification within that tab
+- Click open -> General -> allow apps downloaded from:
+- Click allow anyway next to the plink notification within that tab
 - Run the command again
 - it should look something like this:
 <img width="444" alt="Screenshot 2025-03-26 at 8 37 43 AM" src="https://github.com/user-attachments/assets/7c492eeb-b1c1-4de6-9bd7-af3d7fd26dae" />
