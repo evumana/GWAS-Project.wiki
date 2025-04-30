@@ -6,6 +6,7 @@ Welcome to the GWAS Workshop 2.0 wiki!
 **Disclaimer:** All of the data in this workshop is imaginary. However, it is reflective of how an actual dataset can look. For the sake of better understanding this workshop (and also for fun), here is the "story," with the data!
 
 The population in this study is a population of LU Wolves! We are studying their individual genotypes to find which Single Nucleotide Polymorphisms- or SNPs- within their genomes contribute most to a LU Wolf's spirit. In other words, the "phenotype" we are studying is a quantification of how much (or how little) spirit a LU Wolf has!
+To find out which SNPs are most significant, we will be conducting a Genome Wide Association Study (GWAS) on this population.
 
 **Another Disclaimer:** PLEASE DO NOT SKIP AROUND THE TUTORIAL. OTHERWISE SOME STEPS MAY NOT WORK!!!!
 
